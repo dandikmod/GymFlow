@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.gymflow.app.domain.ProgramGeneratorTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-12-09T14:14:04" hostname="DESKTOP-MCA2V4E" time="0.108">
+  <properties/>
+  <testcase name="chooseSplitRespectsGoalFrequencyAndLocation" classname="com.gymflow.app.domain.ProgramGeneratorTest" time="0.056"/>
+  <testcase name="emptyLibraryReturnsNull" classname="com.gymflow.app.domain.ProgramGeneratorTest" time="0.001"/>
+  <testcase name="homeProfileOnlyUsesAvailableEquipment" classname="com.gymflow.app.domain.ProgramGeneratorTest" time="0.041"/>
+  <testcase name="slotsAndRestScaleWithProfile" classname="com.gymflow.app.domain.ProgramGeneratorTest" time="0.0"/>
+  <testcase name="dislikedExercisesAreNeverScheduled" classname="com.gymflow.app.domain.ProgramGeneratorTest" time="0.004"/>
+  <testcase name="under18PlanIsConservativeAndNeverWeightLossFocused" classname="com.gymflow.app.domain.ProgramGeneratorTest" time="0.001"/>
+  <testcase name="generatesRequestedNumberOfDaysWithRealExercises" classname="com.gymflow.app.domain.ProgramGeneratorTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,197 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.gymflow.app"
+4    android:versionCode="1"
+5    android:versionName="1.0.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <!-- Only permissions needed for local reminders and the rest timer. -->
+12    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+12-->C:\Users\liano\Desktop\gymflow\app\src\main\AndroidManifest.xml:5:5-77
+12-->C:\Users\liano\Desktop\gymflow\app\src\main\AndroidManifest.xml:5:22-74
+13    <uses-permission android:name="android.permission.VIBRATE" />
+13-->C:\Users\liano\Desktop\gymflow\app\src\main\AndroidManifest.xml:6:5-66
+13-->C:\Users\liano\Desktop\gymflow\app\src\main\AndroidManifest.xml:6:22-63
+14    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+14-->C:\Users\liano\Desktop\gymflow\app\src\main\AndroidManifest.xml:7:5-81
+14-->C:\Users\liano\Desktop\gymflow\app\src\main\AndroidManifest.xml:7:22-78
+15    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+15-->C:\Users\liano\Desktop\gymflow\app\src\main\AndroidManifest.xml:8:5-77
+15-->C:\Users\liano\Desktop\gymflow\app\src\main\AndroidManifest.xml:8:22-74
+16    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
+16-->C:\Users\liano\Desktop\gymflow\app\src\main\AndroidManifest.xml:9:5-89
+16-->C:\Users\liano\Desktop\gymflow\app\src\main\AndroidManifest.xml:9:22-86
+17    <uses-permission android:name="android.permission.WAKE_LOCK" />
+17-->C:\Users\liano\Desktop\gymflow\app\src\main\AndroidManifest.xml:10:5-68
+17-->C:\Users\liano\Desktop\gymflow\app\src\main\AndroidManifest.xml:10:22-65
+18
+19    <permission
+19-->[androidx.core:core:1.13.1] C:\Users\liano\.gradle\caches\transforms-4\7f8e6baf762c9aa10d02cda5aed9176f\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
+20        android:name="com.gymflow.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+20-->[androidx.core:core:1.13.1] C:\Users\liano\.gradle\caches\transforms-4\7f8e6baf762c9aa10d02cda5aed9176f\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
+21        android:protectionLevel="signature" />
+21-->[androidx.core:core:1.13.1] C:\Users\liano\.gradle\caches\transforms-4\7f8e6baf762c9aa10d02cda5aed9176f\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
+22
+23    <uses-permission android:name="com.gymflow.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+23-->[androidx.core:core:1.13.1] C:\Users\liano\.gradle\caches\transforms-4\7f8e6baf762c9aa10d02cda5aed9176f\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
+23-->[androidx.core:core:1.13.1] C:\Users\liano\.gradle\caches\transforms-4\7f8e6baf762c9aa10d02cda5aed9176f\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
+24
+25    <application
+25-->C:\Users\liano\Desktop\gymflow\app\src\main\AndroidManifest.xml:12:5-52:19
+26        android:name="com.gymflow.app.GymFlowApplication"
+26-->C:\Users\liano\Desktop\gymflow\app\src\main\AndroidManifest.xml:13:9-43
+27        android:allowBackup="true"
+27-->C:\Users\liano\Desktop\gymflow\app\src\main\AndroidManifest.xml:14:9-35
+28        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+28-->[androidx.core:core:1.13.1] C:\Users\liano\.gradle\caches\transforms-4\7f8e6baf762c9aa10d02cda5aed9176f\transformed\core-1.13.1\AndroidManifest.xml:28:18-86
+29        android:dataExtractionRules="@xml/data_extraction_rules"
+29-->C:\Users\liano\Desktop\gymflow\app\src\main\AndroidManifest.xml:15:9-65
+30        android:enableOnBackInvokedCallback="true"
+30-->C:\Users\liano\Desktop\gymflow\app\src\main\AndroidManifest.xml:22:9-51
+31        android:extractNativeLibs="false"
+32        android:fullBackupContent="@xml/backup_rules"
+32-->C:\Users\liano\Desktop\gymflow\app\src\main\AndroidManifest.xml:16:9-54
+33        android:icon="@mipmap/ic_launcher"
+33-->C:\Users\liano\Desktop\gymflow\app\src\main\AndroidManifest.xml:17:9-43
+34        android:label="@string/app_name"
+34-->C:\Users\liano\Desktop\gymflow\app\src\main\AndroidManifest.xml:18:9-41
+35        android:roundIcon="@mipmap/ic_launcher_round"
+35-->C:\Users\liano\Desktop\gymflow\app\src\main\AndroidManifest.xml:19:9-54
+36        android:supportsRtl="true"
+36-->C:\Users\liano\Desktop\gymflow\app\src\main\AndroidManifest.xml:20:9-35
+37        android:theme="@style/Theme.GymFlow" >
+37-->C:\Users\liano\Desktop\gymflow\app\src\main\AndroidManifest.xml:21:9-45
+38        <activity
+38-->C:\Users\liano\Desktop\gymflow\app\src\main\AndroidManifest.xml:24:9-33:20
+39            android:name="com.gymflow.app.MainActivity"
+39-->C:\Users\liano\Desktop\gymflow\app\src\main\AndroidManifest.xml:25:13-41
+40            android:exported="true"
+40-->C:\Users\liano\Desktop\gymflow\app\src\main\AndroidManifest.xml:26:13-36
+41            android:theme="@style/Theme.GymFlow.Splash"
+41-->C:\Users\liano\Desktop\gymflow\app\src\main\AndroidManifest.xml:27:13-56
+42            android:windowSoftInputMode="adjustResize" >
+42-->C:\Users\liano\Desktop\gymflow\app\src\main\AndroidManifest.xml:28:13-55
+43            <intent-filter>
+43-->C:\Users\liano\Desktop\gymflow\app\src\main\AndroidManifest.xml:29:13-32:29
+44                <action android:name="android.intent.action.MAIN" />
+44-->C:\Users\liano\Desktop\gymflow\app\src\main\AndroidManifest.xml:30:17-69
+44-->C:\Users\liano\Desktop\gymflow\app\src\main\AndroidManifest.xml:30:25-66
+45
+46                <category android:name="android.intent.category.LAUNCHER" />
+46-->C:\Users\liano\Desktop\gymflow\app\src\main\AndroidManifest.xml:31:17-77
+46-->C:\Users\liano\Desktop\gymflow\app\src\main\AndroidManifest.xml:31:27-74
+47            </intent-filter>
+48        </activity>
+49
+50        <service
+50-->C:\Users\liano\Desktop\gymflow\app\src\main\AndroidManifest.xml:35:9-42:19
+51            android:name="com.gymflow.app.timer.RestTimerService"
+51-->C:\Users\liano\Desktop\gymflow\app\src\main\AndroidManifest.xml:36:13-51
+52            android:exported="false"
+52-->C:\Users\liano\Desktop\gymflow\app\src\main\AndroidManifest.xml:37:13-37
+53            android:foregroundServiceType="specialUse" >
+53-->C:\Users\liano\Desktop\gymflow\app\src\main\AndroidManifest.xml:38:13-55
+54            <property
+54-->C:\Users\liano\Desktop\gymflow\app\src\main\AndroidManifest.xml:39:13-41:70
+55                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+55-->C:\Users\liano\Desktop\gymflow\app\src\main\AndroidManifest.xml:40:17-76
+56                android:value="rest timer countdown for a workout" />
+56-->C:\Users\liano\Desktop\gymflow\app\src\main\AndroidManifest.xml:41:17-67
+57        </service>
+58
+59        <receiver
+59-->C:\Users\liano\Desktop\gymflow\app\src\main\AndroidManifest.xml:44:9-51:20
+60            android:name="com.gymflow.app.notifications.ReminderReceiver"
+60-->C:\Users\liano\Desktop\gymflow\app\src\main\AndroidManifest.xml:45:13-59
+61            android:enabled="true"
+61-->C:\Users\liano\Desktop\gymflow\app\src\main\AndroidManifest.xml:46:13-35
+62            android:exported="true" >
+62-->C:\Users\liano\Desktop\gymflow\app\src\main\AndroidManifest.xml:47:13-36
+63            <intent-filter>
+63-->C:\Users\liano\Desktop\gymflow\app\src\main\AndroidManifest.xml:48:13-50:29
+64                <action android:name="android.intent.action.BOOT_COMPLETED" />
+64-->C:\Users\liano\Desktop\gymflow\app\src\main\AndroidManifest.xml:49:17-79
+64-->C:\Users\liano\Desktop\gymflow\app\src\main\AndroidManifest.xml:49:25-76
+65            </intent-filter>
+66        </receiver>
+67
+68        <provider
+68-->[androidx.emoji2:emoji2:1.3.0] C:\Users\liano\.gradle\caches\transforms-4\a4a1d3c8a5057544deb15928680b83f0\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+69            android:name="androidx.startup.InitializationProvider"
+69-->[androidx.emoji2:emoji2:1.3.0] C:\Users\liano\.gradle\caches\transforms-4\a4a1d3c8a5057544deb15928680b83f0\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
+70            android:authorities="com.gymflow.app.androidx-startup"
+70-->[androidx.emoji2:emoji2:1.3.0] C:\Users\liano\.gradle\caches\transforms-4\a4a1d3c8a5057544deb15928680b83f0\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
+71            android:exported="false" >
+71-->[androidx.emoji2:emoji2:1.3.0] C:\Users\liano\.gradle\caches\transforms-4\a4a1d3c8a5057544deb15928680b83f0\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
+72            <meta-data
+72-->[androidx.emoji2:emoji2:1.3.0] C:\Users\liano\.gradle\caches\transforms-4\a4a1d3c8a5057544deb15928680b83f0\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+73                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+73-->[androidx.emoji2:emoji2:1.3.0] C:\Users\liano\.gradle\caches\transforms-4\a4a1d3c8a5057544deb15928680b83f0\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+74                android:value="androidx.startup" />
+74-->[androidx.emoji2:emoji2:1.3.0] C:\Users\liano\.gradle\caches\transforms-4\a4a1d3c8a5057544deb15928680b83f0\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+75            <meta-data
+75-->[androidx.lifecycle:lifecycle-process:2.8.2] C:\Users\liano\.gradle\caches\transforms-4\3ccacad08c22bc55c6e4d8aa3c16613c\transformed\lifecycle-process-2.8.2\AndroidManifest.xml:29:13-31:52
+76                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+76-->[androidx.lifecycle:lifecycle-process:2.8.2] C:\Users\liano\.gradle\caches\transforms-4\3ccacad08c22bc55c6e4d8aa3c16613c\transformed\lifecycle-process-2.8.2\AndroidManifest.xml:30:17-78
+77                android:value="androidx.startup" />
+77-->[androidx.lifecycle:lifecycle-process:2.8.2] C:\Users\liano\.gradle\caches\transforms-4\3ccacad08c22bc55c6e4d8aa3c16613c\transformed\lifecycle-process-2.8.2\AndroidManifest.xml:31:17-49
+78            <meta-data
+78-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\liano\.gradle\caches\transforms-4\1aba5a36701899739e02e1190a6fa521\transformed\profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+79                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+79-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\liano\.gradle\caches\transforms-4\1aba5a36701899739e02e1190a6fa521\transformed\profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+80                android:value="androidx.startup" />
+80-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\liano\.gradle\caches\transforms-4\1aba5a36701899739e02e1190a6fa521\transformed\profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+81        </provider>
+82
+83        <service
+83-->[androidx.room:room-runtime:2.6.1] C:\Users\liano\.gradle\caches\transforms-4\45e55d47887c212f755ce4f597ac2293\transformed\room-runtime-2.6.1\AndroidManifest.xml:24:9-28:63
+84            android:name="androidx.room.MultiInstanceInvalidationService"
+84-->[androidx.room:room-runtime:2.6.1] C:\Users\liano\.gradle\caches\transforms-4\45e55d47887c212f755ce4f597ac2293\transformed\room-runtime-2.6.1\AndroidManifest.xml:25:13-74
+85            android:directBootAware="true"
+85-->[androidx.room:room-runtime:2.6.1] C:\Users\liano\.gradle\caches\transforms-4\45e55d47887c212f755ce4f597ac2293\transformed\room-runtime-2.6.1\AndroidManifest.xml:26:13-43
+86            android:exported="false" />
+86-->[androidx.room:room-runtime:2.6.1] C:\Users\liano\.gradle\caches\transforms-4\45e55d47887c212f755ce4f597ac2293\transformed\room-runtime-2.6.1\AndroidManifest.xml:27:13-37
+87
+88        <receiver
+88-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\liano\.gradle\caches\transforms-4\1aba5a36701899739e02e1190a6fa521\transformed\profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+89            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+89-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\liano\.gradle\caches\transforms-4\1aba5a36701899739e02e1190a6fa521\transformed\profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+90            android:directBootAware="false"
+90-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\liano\.gradle\caches\transforms-4\1aba5a36701899739e02e1190a6fa521\transformed\profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+91            android:enabled="true"
+91-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\liano\.gradle\caches\transforms-4\1aba5a36701899739e02e1190a6fa521\transformed\profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+92            android:exported="true"
+92-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\liano\.gradle\caches\transforms-4\1aba5a36701899739e02e1190a6fa521\transformed\profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+93            android:permission="android.permission.DUMP" >
+93-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\liano\.gradle\caches\transforms-4\1aba5a36701899739e02e1190a6fa521\transformed\profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+94            <intent-filter>
+94-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\liano\.gradle\caches\transforms-4\1aba5a36701899739e02e1190a6fa521\transformed\profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+95                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+95-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\liano\.gradle\caches\transforms-4\1aba5a36701899739e02e1190a6fa521\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+95-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\liano\.gradle\caches\transforms-4\1aba5a36701899739e02e1190a6fa521\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+96            </intent-filter>
+97            <intent-filter>
+97-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\liano\.gradle\caches\transforms-4\1aba5a36701899739e02e1190a6fa521\transformed\profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+98                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+98-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\liano\.gradle\caches\transforms-4\1aba5a36701899739e02e1190a6fa521\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+98-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\liano\.gradle\caches\transforms-4\1aba5a36701899739e02e1190a6fa521\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+99            </intent-filter>
+100            <intent-filter>
+100-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\liano\.gradle\caches\transforms-4\1aba5a36701899739e02e1190a6fa521\transformed\profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+101                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+101-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\liano\.gradle\caches\transforms-4\1aba5a36701899739e02e1190a6fa521\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+101-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\liano\.gradle\caches\transforms-4\1aba5a36701899739e02e1190a6fa521\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+102            </intent-filter>
+103            <intent-filter>
+103-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\liano\.gradle\caches\transforms-4\1aba5a36701899739e02e1190a6fa521\transformed\profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+104                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+104-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\liano\.gradle\caches\transforms-4\1aba5a36701899739e02e1190a6fa521\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+104-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\liano\.gradle\caches\transforms-4\1aba5a36701899739e02e1190a6fa521\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
+105            </intent-filter>
+106        </receiver>
+107    </application>
+108
+109</manifest>
