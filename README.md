@@ -163,6 +163,28 @@ app/
 
 **Not**: Release APK'imzalanmamıştır. Play Store'a yüklemek için imzalama anahtarı gerekir.
 
+### Release APK'yi imzalamak
+
+1. **Keystore oluştur** (yerelde, bir kez):
+   ```bash
+   keytool -genkeypair -v -keystore gymflow-upload-keystore.jks -keyalg RSA -keysize 2048 -validity 10000 -alias gymflow -storepass SIFRENIZ -keypass SIFRENIZ -dname "CN=GymFlow, O=GymFlow, C=TR"
+   ```
+
+2. **Keystore'u `.gitignore`'a ekleyin** (asla repoya commit etme).
+
+3. **GitHub Secrets ekle** (Repo > Settings > Secrets and variables > Actions):
+   - `GYMFLOW_RELEASE_STORE_FILE` — keystore dosyasının **base64** hali
+   - `GYMFLOW_RELEASE_STORE_PASSWORD` — keystore şifreniz
+   - `GYMFLOW_RELEASE_KEY_ALIAS` — `gymflow`
+   - `GYMFLOW_RELEASE_KEY_PASSWORD` — anahtar şifreniz
+
+   Keystore'u base64'e çevirmek için:
+   ```bash
+   base64 gymflow-upload-keystore.jks
+   ```
+
+Her push'ta GitHub Actions otomatik olarak imzalı `app-release.apk` artifact olarak yükler.
+
 ## 🧪 Test
 
 ```bash

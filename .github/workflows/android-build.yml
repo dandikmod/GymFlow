@@ -43,13 +43,17 @@ jobs:
         env:
           GRADLE_OPTS: '-Xmx4g'
 
+      - name: Decode release keystore
+        if: env.GYMFLOW_RELEASE_STORE_FILE != ''
+        run: echo "${{ secrets.GYMFLOW_RELEASE_STORE_FILE }}" | base64 -d > ./gymflow-upload-keystore.jks
+        env:
+          GYMFLOW_RELEASE_STORE_FILE: ${{ secrets.GYMFLOW_RELEASE_STORE_FILE }}
+
       - name: Build debug and release APKs
         run: ./gradlew assembleDebug assembleRelease --stacktrace
         env:
           GRADLE_OPTS: '-Xmx4g'
-          # Optional release signing. Add these repository secrets to receive a
-          # signed release APK instead of app-release-unsigned.apk.
-          GYMFLOW_RELEASE_STORE_FILE: ${{ secrets.GYMFLOW_RELEASE_STORE_FILE }}
+          GYMFLOW_RELEASE_STORE_FILE: ${{ github.workspace }}/gymflow-upload-keystore.jks
           GYMFLOW_RELEASE_STORE_PASSWORD: ${{ secrets.GYMFLOW_RELEASE_STORE_PASSWORD }}
           GYMFLOW_RELEASE_KEY_ALIAS: ${{ secrets.GYMFLOW_RELEASE_KEY_ALIAS }}
           GYMFLOW_RELEASE_KEY_PASSWORD: ${{ secrets.GYMFLOW_RELEASE_KEY_PASSWORD }}

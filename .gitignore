@@ -1,0 +1,30 @@
+# Keystore (never commit signing keys)
+*.jks
+*.keystore
+gymflow-upload-keystore.jks
+
+# Built application files
+*.apk
+*.aab
+
+# Gradle
+.gradle/
+build/
+
+# Local configuration file (sdk path, etc.)
+local.properties
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Keystore properties
+key.properties
+*.properties
