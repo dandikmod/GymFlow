@@ -4,6 +4,7 @@ import android.app.Application
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.gymflow.app.AppContainer
+import com.gymflow.app.data.Equipment
 import com.gymflow.app.data.AppSettings
 import com.gymflow.app.data.ExerciseEntity
 import com.gymflow.app.data.HistorySet
