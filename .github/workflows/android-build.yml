@@ -61,15 +61,25 @@ jobs:
           fi
           ./gradlew :app:assembleRelease --console=plain
 
-
-      - name: List APK outputs
-        run: ls -lR app/build/outputs/apk
+      - name: Diagnose build outputs
+        if: always()
+        run: |
+          {
+            echo "### Build output diagnosis"
+            echo '```'
+            pwd
+            ls -la
+            find . -maxdepth 6 -name '*.apk' 2>/dev/null
+            find . -maxdepth 4 -type d -name build 2>/dev/null
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
 
       - name: Upload debug APK
         uses: actions/upload-artifact@v4
         with:
           name: gymflow-debug-${{ github.run_number }}
           path: app/build/outputs/apk/debug/app-debug.apk
+          if-no-files-found: error
 
       - name: Upload release APK
         uses: actions/upload-artifact@v4
@@ -85,6 +95,3 @@ jobs:
           name: test-report-${{ github.run_number }}
           path: app/build/reports/tests/
           if-no-files-found: ignore
-
-
-
