@@ -27,7 +27,12 @@ data class AppSettings(
     val showPrevious: Boolean = true,
     val restEndAt: Long = 0L,
     val restDuration: Int = 0,
-    val exercisesSeeded: Boolean = false
+    val exercisesSeeded: Boolean = false,
+    val calorieGoal: Int = 2200,
+    val proteinGoal: Int = 140,
+    val carbsGoal: Int = 240,
+    val fatGoal: Int = 73,
+    val waterGoalMl: Int = 2500
 )
 
 class SettingsStore(private val context: Context) {
@@ -48,6 +53,11 @@ class SettingsStore(private val context: Context) {
         val restEndAt = longPreferencesKey("rest_end_at")
         val restDuration = intPreferencesKey("rest_duration")
         val seeded = booleanPreferencesKey("seeded")
+        val calorieGoal = intPreferencesKey("nutrition_calories")
+        val proteinGoal = intPreferencesKey("nutrition_protein")
+        val carbsGoal = intPreferencesKey("nutrition_carbs")
+        val fatGoal = intPreferencesKey("nutrition_fat")
+        val waterGoal = intPreferencesKey("nutrition_water")
     }
 
     val settings: Flow<AppSettings> = context.settingsDataStore.data.map { p ->
@@ -66,7 +76,12 @@ class SettingsStore(private val context: Context) {
             showPrevious = p[Keys.showPrevious] ?: true,
             restEndAt = p[Keys.restEndAt] ?: 0L,
             restDuration = p[Keys.restDuration] ?: 0,
-            exercisesSeeded = p[Keys.seeded] ?: false
+            exercisesSeeded = p[Keys.seeded] ?: false,
+            calorieGoal = p[Keys.calorieGoal] ?: 2200,
+            proteinGoal = p[Keys.proteinGoal] ?: 140,
+            carbsGoal = p[Keys.carbsGoal] ?: 240,
+            fatGoal = p[Keys.fatGoal] ?: 73,
+            waterGoalMl = p[Keys.waterGoal] ?: 2500
         )
     }
 
@@ -84,6 +99,15 @@ class SettingsStore(private val context: Context) {
         it[Keys.reminderMinute] = minute.coerceIn(0, 59)
     }
     suspend fun setShowPrevious(value: Boolean) = edit { it[Keys.showPrevious] = value }
+
+    suspend fun setNutritionGoals(goals: NutritionGoals) = edit {
+        it[Keys.calorieGoal] = goals.calories.coerceIn(800, 6000)
+        it[Keys.proteinGoal] = goals.proteinGrams.coerceIn(0, 500)
+        it[Keys.carbsGoal] = goals.carbsGrams.coerceIn(0, 800)
+        it[Keys.fatGoal] = goals.fatGrams.coerceIn(0, 300)
+        it[Keys.waterGoal] = goals.waterMl.coerceIn(500, 8000)
+    }
+
     suspend fun setRestTimer(endAt: Long, duration: Int) = edit {
         it[Keys.restEndAt] = endAt
         it[Keys.restDuration] = duration

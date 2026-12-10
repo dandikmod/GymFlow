@@ -26,6 +26,7 @@ import androidx.compose.material.icons.rounded.FitnessCenter
 import androidx.compose.material.icons.rounded.Home
 import androidx.compose.material.icons.rounded.Insights
 import androidx.compose.material.icons.rounded.Person
+import androidx.compose.material.icons.rounded.Restaurant
 import androidx.compose.material.icons.rounded.SelfImprovement
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.Icon
@@ -73,12 +74,14 @@ import com.gymflow.app.ui.screens.ProfileScreen
 import com.gymflow.app.ui.screens.ProgramScreen
 import com.gymflow.app.ui.screens.StatsScreen
 import com.gymflow.app.ui.screens.WorkoutScreen
+import com.gymflow.app.ui.screens.nutrition.NutritionScreen
 import com.gymflow.app.ui.theme.GymFlowTheme
 import com.gymflow.app.ui.theme.SageDeep
 import com.gymflow.app.ui.viewmodel.CalendarViewModel
 import com.gymflow.app.ui.viewmodel.ExerciseDetailViewModel
 import com.gymflow.app.ui.viewmodel.ExercisesViewModel
 import com.gymflow.app.ui.viewmodel.HomeViewModel
+import com.gymflow.app.ui.viewmodel.NutritionViewModel
 import com.gymflow.app.ui.viewmodel.OnboardingViewModel
 import com.gymflow.app.ui.viewmodel.ProfileViewModel
 import com.gymflow.app.ui.viewmodel.ProgramViewModel
@@ -91,6 +94,7 @@ private enum class Tab(val icon: ImageVector, val tr: String, val en: String) {
     HOME(Icons.Rounded.Home, "Ana Sayfa", "Home"),
     PROGRAM(Icons.AutoMirrored.Rounded.EventNote, "Program", "Plan"),
     EXERCISES(Icons.Rounded.FitnessCenter, "Egzersizler", "Exercises"),
+    NUTRITION(Icons.Rounded.Restaurant, "Beslenme", "Nutrition"),
     STATS(Icons.Rounded.Insights, "İstatistik", "Stats"),
     PROFILE(Icons.Rounded.Person, "Profil", "Profile")
 }
@@ -281,6 +285,12 @@ private fun MainTabs(
                     ExercisesScreen(viewModel = vm, onOpenExercise = onOpenExercise)
                 }
                 3 -> {
+                    val vm: NutritionViewModel = viewModel(
+                        factory = viewModelFactory { NutritionViewModel(container) }
+                    )
+                    NutritionScreen(viewModel = vm)
+                }
+                4 -> {
                     val vm: StatsViewModel = viewModel(
                         factory = viewModelFactory { StatsViewModel(container) }
                     )

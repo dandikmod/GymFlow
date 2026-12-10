@@ -1,6 +1,7 @@
 package com.gymflow.app.data
 
 import android.content.Context
+import androidx.room.AutoMigration
 import androidx.room.Database
 import androidx.room.Room
 import androidx.room.RoomDatabase
@@ -18,9 +19,13 @@ import org.json.JSONObject
         SetEntity::class,
         ProgramEntity::class,
         ProgramDayEntity::class,
-        ProgramExerciseEntity::class
+        ProgramExerciseEntity::class,
+        FoodEntity::class,
+        NutritionLogEntity::class,
+        NutritionDayEntity::class
     ],
-    version = 1,
+    version = 2,
+    autoMigrations = [AutoMigration(from = 1, to = 2)],
     exportSchema = true
 )
 @TypeConverters(Converters::class)
@@ -33,6 +38,8 @@ abstract class GymFlowDatabase : RoomDatabase() {
     abstract fun programDao(): ProgramDao
     abstract fun programDayDao(): ProgramDayDao
     abstract fun programExerciseDao(): ProgramExerciseDao
+    abstract fun foodDao(): FoodDao
+    abstract fun nutritionDao(): NutritionDao
 
     companion object {
         fun create(context: Context): GymFlowDatabase =

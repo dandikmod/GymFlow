@@ -1,216 +1,202 @@
-# GymFlow - Akıllı Android Fitness Uygulaması
+# GymFlow - Çevrimdışı Android Fitness Uygulaması
 
-Modern, profesyonel ve akıllı bir Android fitness uygulaması. GymWork'ten ilham alarak geliştirilmiş, kendine özgü tasarımı ve özellikleri bulunan tam çevrimdışı çalışabilen bir fitness takip uygulaması.
+GymFlow, tamamen **çevrimdışı** çalışan bir Android fitness uygulamasıdır. Hesap
+oluşturmanız gerekmez, hiçbir veri cihazdan dışarı çıkmaz. Antrenman programı
+oluşturma, canlı set takibi, dinlenme sayacı, 153 egzersizlik fotoğraflı kütüphane
+ve günlük beslenme/makro takibi tek uygulamada toplanmıştır.
 
 ## ✨ Özellikler
 
-### 🎯 Kişiselleştirilmiş Antrenman Programı
-- 13 adımlık detaylı onboarding süreci
-- Yaş, hedef, deneyim seviyesi, ekipmanlar ve tercihlere göre akıllı program oluşturma
-- Full Body, Upper/Lower, Push/Pull/Legs, Ev antrenmanları gibi çoklu program sistemleri
-- Aşırı antrenmanı önleyen, dinlenme odaklı algoritma
+### 🎯 Akıllı Program Oluşturma
+- Yaş, hedef, deneyim, ekipman ve gün sayısına göre yerel algoritma ile program üretimi
+- Full Body, Upper/Lower, Push/Pull/Legs ve ev antrenmanı şablonları
+- Aynı kas grubunu üst üste yüklemeyen, dinlenmeyi gözeten yerleşim
+- 18 yaş altı için güvenli program: ağırlık artırma hedefi ve agresif kalori açığı yok
 
-### 🏋️ Kapsamlı Egzersiz Kütüphanesi
-- 150+ egzersiz (kas grubu, ekipman, zorluk seviyesine göre kategorize)
-- Her egzersiz için: başlangıç/bitiş pozisyonu, animasyon/GIF, anatomik çizim
-- Çalışan kas grupları (birincil/ikincil), nefes teknikleri, sık hatalar, güvenlik uyarıları
-- Arama, filtreleme (kas grubu, ekipman, zorluk, ev/spor salonu, favoriler)
+### 🏋️ Egzersiz Kütüphanesi
+- **153 egzersiz**, **306 yerel WebP görsel** (başlangıç + bitiş pozisyonu)
+- Kas grubu, ekipman, zorluk, ev/spor salonu ve favorilere göre arama/filtreleme
+- Her egzersizde: açıklama, adım adım uygulama, nefes tekniği, sık hatalar,
+  güvenlik uyarıları ve alternatif hareketler
+- Görseller uygulamanın içinde paketlidir; internet izni yoktur
 
-### ⏱️ Canlı Antrenman Takibi
-- Set bazlı takip (tekrar, kilo, RPE, dinlenme süresi)
-- Önceki antrenman verilerini gösterme (son kilo, tekrar)
-- Set ekleme/silme, hareket değiştirme, sıralama değiştirme
-- Otomatik dinlenme sayacı (bildirim + titreşim, kilit ekranında görünür)
-- Antrenman yarıda kalırsa kaldığı yerden devam etme
+### ⏱️ Canlı Antrenman
+- Set bazlı takip (tekrar, kilo, RPE, tamamlandı işareti)
+- Önceki antrenmandan son kilo/tekrar bilgisini gösterme
+- Set ekleme/silme, hareket değiştirme
+- Otomatik dinlenme sayacı: bildirim + titreşim + ses, kilit ekranında görünür
+- Uygulama kapansa bile devam eden dinlenme süresi
 
-### 📊 İstatistikler ve Gelişim Takibi
-- Haftalık/aylık/yıllık antrenman sayısı ve süreleri
-- Hareket bazlı ağırlık/tekrar/set grafikleri
-- Kas grubu dağılımı, en çok yapılan egzersizler
-- Kişisel rekorlar (PR), antrenman devamlılığı (streak)
-- Kendi geçmişinizle karşılaştırma (başka kullanıcılarla değil)
+### 🥗 Beslenme Takibi
+- 113 besinlik yerel veritabanı (Türkçe + İngilizce adlar), 100 g başına
+  kalori/protein/karbonhidrat/yağ/lif değerleri
+- Kahvaltı, öğle, akşam ve ara öğün bazında kayıt; porsiyon gramı seçimi
+- Günlük kalori ve makro hedefleri (hazır şablonlar veya elle giriş)
+- Su takibi, geçmiş güne gidip kayıtları görme/düzeltme
+- Özel besin ekleme (markası bilinmeyen yemekler için)
 
-### 📅 Takvim Sistemi
-- Tamamlanan antrenmanlar (yeşil), planlanan (mavi), dinlenme günleri (gri)
-- Herhangi bir güne tıklayarak detay görme
-- Antrenman günlerini sonradan değiştirme
+### 📊 İstatistikler
+- Haftalık/aylık antrenman sayısı, süre ve toplam hacim
+- Kas grubu dağılımı, en çok çalışılan hareketler
+- Hareket bazlı ağırlık ilerlemesi ve kişisel rekorlar
+- Tüm hesaplar gerçek kayıtlardan üretilir; örnek/uydurma veri yoktur
 
-### 🛠️ Özel Program Oluşturucu
-- Sıfırdan program oluşturma (günler, hareketler, set/tekrar, dinlenme)
-- Sürükle-bırak ile hareket sıralama
-- Program şablonları, kopyalama, silme, çoklu program kaydetme
+### 📅 Takvim
+- Tamamlanan ve planlanan antrenman günleri
+- Güne dokunarak o günün antrenman detayını görme
 
 ### ⚙️ Profil ve Ayarlar
-- Tema (Açık/Koyu/Sistem), dil (TR/EN), birim (kg/lb)
-- Bildirim ayarları, veri yedekleme/geri yükleme (JSON/CSV)
-- Antrenman geçmişi dışa aktarma, hesap silme
+- Tema (Açık/Koyu/Sistem), dil (Türkçe/İngilizce), birim (kg/lb)
+- Dinlenme süresi, otomatik başlatma, titreşim/ses/haptik tercihleri
+- Hatırlatma bildirimi saati
+- Tüm verileri sıfırlama ve onboarding'i yeniden başlatma
 
 ## 🏗️ Teknik Altyapı
 
 | Teknoloji | Kullanım Alanı |
 |-----------|----------------|
-| **Kotlin** | Ana programlama dili |
-| **Jetpack Compose** | Modern deklaratif UI |
-| **Material 3** | Tasarım sistemi |
-| **MVVM + Hilt** | Mimarisi ve dependency injection |
-| **Room Database** | Yerel veri saklama (SQLite) |
-| **DataStore** | Kullanıcı tercihleri |
-| **WorkManager** | Arka plan görevleri (bildirimler, yedekleme) |
-| **Coroutines + Flow** | Asenkron programlama |
-| **Coil** | Görsel yükleme (WebP destekli) |
-| **MPAndroidChart** | Grafikler ve istatistikler |
+| **Kotlin 2.0.0** | Ana programlama dili |
+| **Jetpack Compose + Material 3** | Arayüz |
+| **MVVM + StateFlow** | Durum yönetimi |
+| **Room 2.6.1** | Yerel veritabanı (egzersizler, antrenmanlar, besinler) |
+| **DataStore Preferences** | Kullanıcı ayarları |
+| **Coroutines + Flow** | Asenkron işler |
+| **AndroidX SplashScreen** | Açılış ekranı |
+| **AGP 8.5.0 / Gradle 8.7** | Derleme |
+
+Bilinçli olarak kullanılmayanlar: Hilt (manuel `AppContainer`), Coil (özel bitmap
+yükleyici), WorkManager (AlarmManager + bildirim), MPAndroidChart (Compose Canvas).
+Bu sayede APK küçük kalır ve internet izni gerekmez.
 
 ## 📋 Gereksinimler
 
-- Android Studio Koala (2024.1.1) veya üzeri
 - JDK 17
-- Android SDK 34 (compileSdk)
-- Minimum SDK 24 (Android 7.0)
-- Gradle 8.7+
+- Android SDK 34 (compileSdk/targetSdk)
+- Minimum Android 7.0 (API 24)
+- Gradle 8.7 (wrapper dahil)
 
-## 🚀 Kurulum ve Derleme
-
-### Android Studio ile
-
-1. Projeyi klonlayın:
-```bash
-git clone https://github.com/username/gymflow.git
-cd gymflow
-```
-
-2. Android Studio'da `File > Open` ile projeyi açın
-
-3. Gradle sync tamamlanana kadar bekleyin
-
-4. `Build > Build Bundle(s) / APK(s) > Build APK(s)` seçeneğiyle APK oluşturun
-
-### Komut Satırı ile
+## 🚀 Derleme
 
 ```bash
 # Debug APK
-./gradlew assembleDebug
+./gradlew :app:assembleDebug
 
-# Release APK (imzalanmamış)
-./gradlew assembleRelease
+# Release APK (imzasız, imzalama anahtarı verilmezse)
+./gradlew :app:assembleRelease
 
-# Testleri çalıştır
-./gradlew testDebugUnitTest
+# Birim testleri
+./gradlew :app:testDebugUnitTest
 
-# Lint kontrolü
-./gradlew lintDebug
+# Lint
+./gradlew :app:lintDebug
 ```
 
-### GitHub Actions ile Otomatik Build
+Windows'ta `./gradlew` yerine `.\gradlew.bat` kullanın.
 
-Proje `.github/workflows/android-build.yml` dosyasını içerir. Her push/pull request'te:
-- Debug ve Release APK otomatik derlenir
-- APK'lar artifact olarak yüklenir (30 gün saklanır)
-- Gradle cache ile build süreleri optimize edilir
-- Lint ve unit testler çalıştırılır
+### Debug ve release paket adları
 
-## 📱 Uygulama Mimarisi
+| Tür | Paket adı | Sürüm adı |
+|-----|-----------|-----------|
+| Debug | `com.gymflow.app.debug` | `1.2.0-debug` |
+| Release | `com.gymflow.app` | `1.2.0` |
+
+Debug derlemesi ayrı bir paket olduğu için telefonda **ikinci bir GymFlow simgesi**
+oluşturur ve release sürümünün üzerine kurulmaz. Yeni özellikleri görmek için doğru
+simgeyi açtığınızdan emin olun veya eski sürümü kaldırıp tek paket kullanın:
+
+```bash
+adb uninstall com.gymflow.app
+adb uninstall com.gymflow.app.debug
+adb install app/build/outputs/apk/debug/app-debug.apk
+```
+
+### Release imzalama
+
+`app/build.gradle.kts` imzalama bilgilerini ortam değişkenlerinden okur. Vermezseniz
+release APK imzasız üretilir ve cihaza kurulamaz.
+
+```bash
+export GYMFLOW_RELEASE_STORE_FILE=/yol/gymflow.jks
+export GYMFLOW_RELEASE_STORE_PASSWORD=...
+export GYMFLOW_RELEASE_KEY_ALIAS=...
+export GYMFLOW_RELEASE_KEY_PASSWORD=...
+./gradlew :app:assembleRelease
+```
+
+Aynı değişkenler GitHub Actions'ta secret olarak tanımlanabilir.
+
+### GitHub Actions
+
+`.github/workflows/android-build.yml` her push ve pull request'te JDK 17 + SDK 34
+kurulumu yapar, birim testlerini çalıştırır ve debug/release APK'larını artifact
+olarak yükler.
+
+## 📁 Proje Yapısı
 
 ```
-app/
+app/src/main/java/com/gymflow/app/
+├── MainActivity.kt            # Tek activity, Compose girişi
+├── GymFlowApplication.kt      # AppContainer + veri tohumlama
 ├── data/
-│   ├── database/          # Room entities, DAOs, AppDatabase
-│   ├── preferences/       # DataStore preferences
-│   └── repository/        # Repository implementations
-├── di/                    # Hilt modules
-├── domain/
-│   ├── model/             # Domain models
-│   └── usecase/           # Business logic (use cases)
-├── presentation/
-│   ├── navigation/        # Navigation graph
-│   └── ui/
-│       ├── common/        # Shared components, theme
-│       ├── home/          # Home screen
-│       ├── onboarding/    # 13-step onboarding
-│       ├── workout/       # Live workout tracking
-│       ├── exercises/     # Exercise library
-│       ├── statistics/    # Charts & progress
-│       ├── program/       # Program management
-│       ├── calendar/      # Workout calendar
-│       └── profile/       # Settings & profile
-└── util/                  # Extensions, helpers
+│   ├── Models.kt              # Entity'ler, enum'lar, birim dönüşümleri
+│   ├── Daos.kt                # Antrenman/program DAO'ları
+│   ├── GymFlowDatabase.kt     # Room veritabanı + egzersiz tohumlama
+│   ├── NutritionModels.kt     # Besin, öğün, hedef modelleri
+│   ├── NutritionDaos.kt       # Besin/günlük DAO'ları
+│   ├── NutritionRepository.kt # Beslenme veri erişimi
+│   ├── NutritionSeeder.kt     # assets/nutrition/foods.json yükleme
+│   ├── SettingsStore.kt       # DataStore ayarları
+│   ├── GymRepository.kt       # Antrenman/istatistik sorguları
+│   └── ProgramGenerator.kt    # Yerel program algoritması
+├── notifications/             # Dinlenme sayacı bildirimleri
+└── ui/
+    ├── GymFlowApp.kt          # Navigasyon + alt sekmeler
+    ├── Labels.kt              # TR/EN metin ve biçimlendirme
+    ├── components/            # Ortak Compose bileşenleri
+    ├── screens/               # Home, Program, Exercises, Nutrition, Stats, ...
+    ├── viewmodel/             # Ekran ViewModel'leri
+    └── theme/                 # Renkler, tipografi, tema
 ```
 
-## 🎨 Tasarım Sistemi
+## 🎨 Tasarım
 
-- **Renkler**: Pastel yeşil (#4CAF7A), krem, beyaz, koyu gri
-- **Köşeler**: 4dp (küçük), 12dp (orta), 16dp (büyük), 24dp (ekstra büyük)
-- **Gölgeler**: Yumuşak, katmanlı (elevation 2-8dp)
-- **Animasyonlar**: Spring-based (dampingRatio: MediumBouncy)
-- **Mikro etkileşimler**: Buton basışında scale (0.98x), kart seçiminde border animasyonu
-- **Tipografi**: Inter font ailesi (Regular, Medium, SemiBold, Bold)
+- Pastel yeşil (#4E9F7A), krem (#FAF7F1), adaçayı ve şeftali tonları
+- Yumuşak köşeler, düşük gölgeli kartlar, sakin boşluklar
+- Inter font ailesi (SIL Open Font License)
+- Açık/koyu tema ve sistem teması desteği
 
-## 🔒 Gizlilik ve Güvenlik
+## 🔒 Gizlilik
 
-- ✅ Tüm veriler cihazda saklanır (Room + DataStore)
-- ✅ Hiçbir dış sunucuya veri gönderilmez
-- ✅ Hesap oluşturma zorunlu değil
-- ✅ Reklam, takip yazılımı, analytics yok
-- ✅ API anahtarı kaynak kodunda yok
-- ✅ Minimum izinler (bildirim, tam ekran alarm, wake lock)
-- ✅ Yaşa uygun egzersiz önerileri (18 altı için kilo verme programı yok)
+- Tüm veriler cihazda: Room + DataStore
+- `INTERNET` izni **yok**, hiçbir ağ isteği yapılmaz
+- Hesap, reklam, analytics, crash reporting yok
+- İzinler yalnızca bildirim ve yeniden başlatma sonrası alarm için
 
-## 📦 APK Çıktıları
+## 📦 Çıktılar
 
-| Tür | Dosya | Boyut (Tahmini) |
-|-----|-------|-----------------|
-| Debug | `app/build/outputs/apk/debug/app-debug.apk` | ~15-20 MB |
-| Release | `app/build/outputs/apk/release/app-release-unsigned.apk` | ~12-18 MB |
-
-**Not**: Release APK'imzalanmamıştır. Play Store'a yüklemek için imzalama anahtarı gerekir.
-
-### Release APK'yi imzalamak
-
-1. **Keystore oluştur** (yerelde, bir kez):
-   ```bash
-   keytool -genkeypair -v -keystore gymflow-upload-keystore.jks -keyalg RSA -keysize 2048 -validity 10000 -alias gymflow -storepass SIFRENIZ -keypass SIFRENIZ -dname "CN=GymFlow, O=GymFlow, C=TR"
-   ```
-
-2. **Keystore'u `.gitignore`'a ekleyin** (asla repoya commit etme).
-
-3. **GitHub Secrets ekle** (Repo > Settings > Secrets and variables > Actions):
-   - `GYMFLOW_RELEASE_STORE_FILE` — keystore dosyasının **base64** hali
-   - `GYMFLOW_RELEASE_STORE_PASSWORD` — keystore şifreniz
-   - `GYMFLOW_RELEASE_KEY_ALIAS` — `gymflow`
-   - `GYMFLOW_RELEASE_KEY_PASSWORD` — anahtar şifreniz
-
-   Keystore'u base64'e çevirmek için:
-   ```bash
-   base64 gymflow-upload-keystore.jks
-   ```
-
-Her push'ta GitHub Actions otomatik olarak imzalı `app-release.apk` artifact olarak yükler.
+| Tür | Dosya |
+|-----|-------|
+| Debug | `app/build/outputs/apk/debug/app-debug.apk` |
+| Release | `app/build/outputs/apk/release/app-release-unsigned.apk` (imza yoksa) |
 
 ## 🧪 Test
 
-```bash
-# Unit testler
-./gradlew testDebugUnitTest
+`app/src/test` altında program üretimi ve etiket/biçimlendirme birim testleri vardır:
 
-# Enstrümantasyon testleri (cihaz/emülatör gerektirir)
-./gradlew connectedAndroidTest
+```bash
+./gradlew :app:testDebugUnitTest
 ```
 
-## 📄 Lisans
+## 📄 Lisans ve Kaynaklar
 
-Bu proje MIT lisansı altında lisanslanmıştır. Detaylar için `LICENSE` dosyasına bakın.
+- Uygulama kodu: MIT
+- Egzersiz verisi ve görselleri: [yuhonas/free-exercise-db](https://github.com/yuhonas/free-exercise-db) — **Unlicense** (kamu malı)
+- Inter fontu: SIL Open Font License 1.1
+- Besin değerleri: USDA FoodData Central ve yaygın referans değerlerden derlenmiş
+  yaklaşık 100 g değerleri; markaya ve pişirme yöntemine göre değişebilir
 
-## 🤝 Katkıda Bulunma
-
-1. Fork yapın
-2. Feature branch oluşturun (`git checkout -b feature/amazing-feature`)
-3. Değişikliklerinizi commit edin (`git commit -m 'Add amazing feature'`)
-4. Branch'inizi push edin (`git push origin feature/amazing-feature`)
-5. Pull Request açın
-
-## 📞 İletişim
-
-Proje ile ilgili sorularınız için: [GitHub Issues](https://github.com/username/gymflow/issues)
+Ayrıntılı lisans metinleri `app/src/main/assets/licenses/` altındadır.
 
 ---
 
-**GymFlow** - Kendi temporda, kendi kurallarıyla güçlenin. 💪
+**GymFlow** - Kendi temporda, kendi kurallarınla güçlen. 💪

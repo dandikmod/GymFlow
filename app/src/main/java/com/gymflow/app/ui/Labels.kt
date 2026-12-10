@@ -10,7 +10,9 @@ import com.gymflow.app.data.ExerciseEntity
 import com.gymflow.app.data.ExperienceLevel
 import com.gymflow.app.data.Goal
 import com.gymflow.app.data.HistorySet
+import com.gymflow.app.data.MealType
 import com.gymflow.app.data.MuscleGroup
+import com.gymflow.app.data.FoodCategory
 import com.gymflow.app.data.SplitType
 import com.gymflow.app.data.WeightUnit
 import com.gymflow.app.data.WorkoutLocation
@@ -74,6 +76,12 @@ fun SplitType.label(language: AppLanguage): String =
     if (language == AppLanguage.EN) en else tr
 
 fun WorkoutStatus.label(language: AppLanguage): String =
+    if (language == AppLanguage.EN) en else tr
+
+fun MealType.label(language: AppLanguage): String =
+    if (language == AppLanguage.EN) en else tr
+
+fun FoodCategory.label(language: AppLanguage): String =
     if (language == AppLanguage.EN) en else tr
 
 fun dayLabel(index: Int, language: AppLanguage): String {

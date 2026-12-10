@@ -1,6 +1,0 @@
-const val MAIN_HOME = "main_home"
-    const val MAIN_PROGRAM = "main_program"
-    const val MAIN_EXERCISES = "main_exercises"
-    const val MAIN_STATISTICS = "main_statistics"
-    const val MAIN_PROFILE = "main_profile"
-    const val MAIN_NUTRITION = "main_nutrition"

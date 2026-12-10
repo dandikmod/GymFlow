@@ -1,4 +1,4 @@
-package com.gymflow.app.ui.screens
+﻿package com.gymflow.app.ui.screens
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
@@ -19,7 +19,7 @@ import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.EmojiEvents
-import androidx.compose.material.icons.rounded.TrendingUp
+import androidx.compose.material.icons.automirrored.rounded.TrendingUp
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
@@ -63,13 +63,13 @@ fun StatsScreen(viewModel: StatsViewModel) {
         item {
             Column {
                 Text(
-                    langText(language, "İstatistikler", "Statistics"),
+                    langText(language, "Ä°statistikler", "Statistics"),
                     style = MaterialTheme.typography.headlineMedium
                 )
                 Text(
                     langText(
                         language,
-                        "Yalnızca tamamladığın antrenmanlardan hesaplanır.",
+                        "YalnÄ±zca tamamladÄ±ÄŸÄ±n antrenmanlardan hesaplanÄ±r.",
                         "Calculated only from workouts you completed."
                     ),
                     style = MaterialTheme.typography.bodyMedium,
@@ -93,7 +93,7 @@ fun StatsScreen(viewModel: StatsViewModel) {
                 )
                 StatTile(
                     value = "${state.streak}",
-                    label = langText(language, "Seri (gün)", "Streak (days)"),
+                    label = langText(language, "Seri (gÃ¼n)", "Streak (days)"),
                     modifier = Modifier.weight(1f)
                 )
             }
@@ -107,7 +107,7 @@ fun StatsScreen(viewModel: StatsViewModel) {
                 )
                 StatTile(
                     value = "${state.averageMinutes} ${langText(language, "dk", "min")}",
-                    label = langText(language, "Ortalama süre", "Average length"),
+                    label = langText(language, "Ortalama sÃ¼re", "Average length"),
                     modifier = Modifier.weight(1f)
                 )
             }
@@ -116,10 +116,10 @@ fun StatsScreen(viewModel: StatsViewModel) {
         item {
             SoftCard(Modifier.fillMaxWidth()) {
                 Row(verticalAlignment = Alignment.CenterVertically) {
-                    Icon(Icons.Rounded.TrendingUp, null, tint = MaterialTheme.colorScheme.primary)
+                    Icon(Icons.AutoMirrored.Rounded.TrendingUp, null, tint = MaterialTheme.colorScheme.primary)
                     Spacer(Modifier.width(8.dp))
                     Text(
-                        langText(language, "Hacim gelişimi", "Volume trend"),
+                        langText(language, "Hacim geliÅŸimi", "Volume trend"),
                         style = MaterialTheme.typography.titleMedium,
                         modifier = Modifier.weight(1f)
                     )
@@ -156,13 +156,13 @@ fun StatsScreen(viewModel: StatsViewModel) {
         item {
             SoftCard(Modifier.fillMaxWidth()) {
                 Text(
-                    langText(language, "Kas dağılımı (30 gün)", "Muscle split (30 days)"),
+                    langText(language, "Kas daÄŸÄ±lÄ±mÄ± (30 gÃ¼n)", "Muscle split (30 days)"),
                     style = MaterialTheme.typography.titleMedium
                 )
                 Spacer(Modifier.height(12.dp))
                 if (state.distribution.isEmpty()) {
                     Text(
-                        langText(language, "Henüz set verisi yok.", "No set data yet."),
+                        langText(language, "HenÃ¼z set verisi yok.", "No set data yet."),
                         style = MaterialTheme.typography.bodyMedium,
                         color = MaterialTheme.colorScheme.onSurfaceVariant
                     )
@@ -181,7 +181,7 @@ fun StatsScreen(viewModel: StatsViewModel) {
                 Icon(Icons.Rounded.EmojiEvents, null, tint = MaterialTheme.colorScheme.tertiary)
                 Spacer(Modifier.width(8.dp))
                 Text(
-                    langText(language, "Kişisel rekorlar", "Personal records"),
+                    langText(language, "KiÅŸisel rekorlar", "Personal records"),
                     style = MaterialTheme.typography.titleLarge
                 )
             }
@@ -192,7 +192,7 @@ fun StatsScreen(viewModel: StatsViewModel) {
                     Text(
                         langText(
                             language,
-                            "Ağırlıkla tamamladığın ilk setten sonra rekorların burada görünür.",
+                            "AÄŸÄ±rlÄ±kla tamamladÄ±ÄŸÄ±n ilk setten sonra rekorlarÄ±n burada gÃ¶rÃ¼nÃ¼r.",
                             "Your records appear here after your first weighted set."
                         ),
                         style = MaterialTheme.typography.bodyMedium,
@@ -228,7 +228,7 @@ fun StatsScreen(viewModel: StatsViewModel) {
                                 overflow = TextOverflow.Ellipsis
                             )
                             Text(
-                                record.muscle.label(language) + " · " + formatDate(record.date, language),
+                                record.muscle.label(language) + " Â· " + formatDate(record.date, language),
                                 style = MaterialTheme.typography.labelSmall,
                                 color = MaterialTheme.colorScheme.onSurfaceVariant
                             )
@@ -240,7 +240,7 @@ fun StatsScreen(viewModel: StatsViewModel) {
                                 color = MaterialTheme.colorScheme.primary
                             )
                             Text(
-                                "× ${record.reps}",
+                                "Ã— ${record.reps}",
                                 style = MaterialTheme.typography.labelSmall,
                                 color = MaterialTheme.colorScheme.onSurfaceVariant
                             )
@@ -259,10 +259,10 @@ fun StatsScreen(viewModel: StatsViewModel) {
         if (state.recent.isEmpty()) {
             item {
                 EmptyState(
-                    title = langText(language, "Henüz antrenman yok", "No workouts yet"),
+                    title = langText(language, "HenÃ¼z antrenman yok", "No workouts yet"),
                     message = langText(
                         language,
-                        "İlk antrenmanını tamamladığında burada gerçek istatistikler göreceksin.",
+                        "Ä°lk antrenmanÄ±nÄ± tamamladÄ±ÄŸÄ±nda burada gerÃ§ek istatistikler gÃ¶receksin.",
                         "Complete your first workout to see real statistics here."
                     )
                 )
@@ -279,7 +279,7 @@ fun StatsScreen(viewModel: StatsViewModel) {
                                 overflow = TextOverflow.Ellipsis
                             )
                             Text(
-                                "${formatDate(workout.endTime, language)} · ${formatDurationSeconds(workout.durationSeconds)}",
+                                "${formatDate(workout.endTime, language)} Â· ${formatDurationSeconds(workout.durationSeconds)}",
                                 style = MaterialTheme.typography.labelSmall,
                                 color = MaterialTheme.colorScheme.onSurfaceVariant
                             )

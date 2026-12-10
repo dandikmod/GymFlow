@@ -5,6 +5,8 @@ import android.content.Context
 import com.gymflow.app.data.ExerciseSeeder
 import com.gymflow.app.data.GymFlowDatabase
 import com.gymflow.app.data.GymRepository
+import com.gymflow.app.data.NutritionRepository
+import com.gymflow.app.data.NutritionSeeder
 import com.gymflow.app.data.SettingsStore
 import com.gymflow.app.domain.ProgramGenerator
 import com.gymflow.app.notifications.ReminderScheduler
@@ -42,10 +44,12 @@ class AppContainer(context: Context) {
     val database: GymFlowDatabase = GymFlowDatabase.create(context)
     val settingsStore = SettingsStore(context)
     val repository = GymRepository(database, settingsStore)
+    val nutritionRepository = NutritionRepository(database)
     val generator = ProgramGenerator()
 
     private val seedJob = scope.async {
         ExerciseSeeder.seedIfNeeded(context, database)
+        NutritionSeeder.seedIfNeeded(context, database)
     }
 
     /** Waits until the bundled exercise library is available. */
