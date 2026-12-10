@@ -62,17 +62,14 @@ jobs:
           ./gradlew :app:assembleRelease --console=plain
 
       - name: Diagnose build outputs
-        if: always()
         run: |
-          {
-            echo "### Build output diagnosis"
-            echo '```'
-            pwd
-            ls -la
-            find . -maxdepth 6 -name '*.apk' 2>/dev/null
-            find . -maxdepth 4 -type d -name build 2>/dev/null
-            echo '```'
-          } >> "$GITHUB_STEP_SUMMARY"
+          echo "::error title=Diag::pwd=$(pwd)"
+          echo "::error title=Top::$(ls -a | tr '\n' ',')"
+          echo "::error title=App::$(ls -a app 2>&1 | tr '\n' ',')"
+          echo "::error title=Apks::$(find . -maxdepth 7 -name '*.apk' 2>/dev/null | tr '\n' ',')"
+          echo "::error title=Gradle::$(ls -a .gradle 2>&1 | tr '\n' ',')"
+          echo "::error title=Builddirs::$(find . -maxdepth 4 -type d -name build 2>/dev/null | tr '\n' ',')"
+          exit 1
 
       - name: Upload debug APK
         uses: actions/upload-artifact@v4
@@ -95,3 +92,4 @@ jobs:
           name: test-report-${{ github.run_number }}
           path: app/build/reports/tests/
           if-no-files-found: ignore
+
